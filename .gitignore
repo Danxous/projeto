@@ -1,0 +1,45 @@
+# ── Python / Backend ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Outputs gerados pelo backend
+backend/outputs/
+backend/shared_presentations/
+backend/templates/
+
+# Variáveis de ambiente (NUNCA commitar)
+.env
+backend/.env
+frontend/.env
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Node / Frontend ───────────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+
+# ── Sistema operacional ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
